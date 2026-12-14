@@ -149,7 +149,7 @@ The financial data was structured into analytical datasets suitable for Power BI
 The Power BI semantic model consists of 10 tables. Its relational core follows a fact constellation architecture: two fact tables share a common fiscal period dimension.
 
 ```mermaid
-%%{init: {"flowchart": {"padding": 25}}}%%
+%%{init: {"htmlLabels": false, "flowchart": {"htmlLabels": false}}}%%
 flowchart TD
     FP["Fiscal_Period"]
     PR["Product_Revenue"]
