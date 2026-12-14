@@ -2,17 +2,88 @@
 
 **Financial Performance & Business Insights | Power BI Portfolio Project**
 
-An interactive business intelligence solution designed to explore Apple's financial performance, identify revenue growth drivers, evaluate regional dynamics, and translate financial data into actionable business insights.
+An interactive business intelligence solution designed to analyze Apple's financial performance, identify revenue growth drivers, evaluate regional dynamics, and translate financial results into strategic business insights.
 
-The project combines financial analytics, relational data modeling, dynamic DAX calculations, custom visualizations, and executive-level storytelling within an Apple-inspired dashboard.
+The project combines financial analytics, relational data modeling, dynamic DAX calculations, custom Deneb visualizations, and executive-level storytelling within an Apple-inspired dashboard.
 
----
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-414141?style=flat-square)
+![Deneb](https://img.shields.io/badge/Deneb-007AFF?style=flat-square)
+![Vega](https://img.shields.io/badge/Vega-4C78A8?style=flat-square)
+![Vega-Lite](https://img.shields.io/badge/Vega--Lite-4C78A8?style=flat-square)
+![CSV](https://img.shields.io/badge/CSV-217346?style=flat-square)
 
 ## Dashboard Preview
 
-<!-- Final dashboard screenshot will be added here -->
+![Apple Business Intelligence — FY2026 dashboard](assets/dashboard-fy2026.png)
 
----
+*Interactive executive dashboard featuring revenue KPIs, quarterly trends, product growth drivers, regional performance, revenue mix, and a dedicated iPhone-inspired Business Insights interface.*
+
+## Key Business Insights — FY2023–FY2026
+
+The dashboard explores four fiscal years and 16 quarters of financial performance, identifying changes in revenue dynamics, growth drivers, regional performance, and strategic business challenges.
+
+### Financial Performance Overview
+
+| Fiscal Year | Total Revenue | YoY Growth | Business Context |
+|---|---:|---:|---|
+| FY2023 | $383.29B | -2.8% | Revenue contraction |
+| FY2024 | $391.04B | +2.0% | Gradual recovery |
+| FY2025 | $416.16B | +6.4% | Accelerating growth |
+| FY2026 | $478.83B | +15.1% | Strong revenue expansion |
+
+### FY2023 — Revenue Contraction
+
+- Total revenue declined by 2.8%.
+- Japan recorded the largest percentage revenue decline (-6.6%).
+- The Americas accounted for the largest absolute regional decline (-$7.10B).
+
+### FY2024 — Gradual Recovery
+
+- Total revenue returned to growth (+2.0%).
+- Europe recorded the strongest regional percentage growth (+7.5%).
+- Greater China continued to decline (-7.7%).
+
+### FY2025 — Accelerating Growth
+
+- Annual revenue growth accelerated to 6.4%.
+- Japan delivered the highest regional percentage growth (+14.6%).
+- Greater China remained under pressure (-3.8%).
+
+### FY2026 — Strong Revenue Expansion
+
+<table>
+<tr>
+<td align="center"><h2>$478.83B</h2>Total Revenue</td>
+<td align="center"><h2>+15.1%</h2>Annual Revenue Growth</td>
+<td align="center"><h2>71%</h2>iPhone Contribution to Growth</td>
+<td align="center"><h2>+28.0%</h2>Greater China Revenue Growth</td>
+</tr>
+</table>
+
+**Growth Concentration**
+
+Apple's annual revenue increased by approximately $62.67 billion. iPhone contributed $44.51 billion, accounting for approximately 71% of net revenue growth.
+
+**Revenue Diversification**
+
+Revenue beyond iPhone reached $224.74 billion, growing 8.8% year over year. The broader product and services ecosystem accounted for 46.9% of total revenue.
+
+**Regional Growth**
+
+The Americas generated the largest absolute regional revenue increase ($19.73 billion), while Greater China recorded the highest percentage growth (+28.0%).
+
+### Dynamic Business Insights
+
+The dashboard extends beyond traditional financial reporting through 12 contextual business insights distributed across four fiscal years.
+
+Three dedicated insight cards dynamically respond to the selected fiscal year, connecting quantitative financial performance with broader strategic business context.
+
+This approach enables users to explore Apple's evolving business performance rather than focusing exclusively on the latest reporting period.
+
+*Financial figures are based on the project's analytical datasets. Revenue growth contribution is calculated relative to net total revenue growth, not total revenue share.*
+
+
 
 ## Business Objectives
 
@@ -24,8 +95,6 @@ The project addresses five key business questions:
 - Which geographic markets drive financial performance?
 - What business opportunities and risks emerge from financial results?
 
----
-
 ## Project Scope
 
 | Dimension | Coverage |
@@ -33,15 +102,14 @@ The project addresses five key business questions:
 | Historical financial data | FY2022–FY2026 |
 | Interactive reporting period | FY2023–FY2026 |
 | Revenue analysis | Annual and quarterly |
-| Product categories | 5 |
-| Geographic segments | 5 |
-| Data model | 10 tables |
+| Product categories | iPhone, Mac, iPad, Services, Accessories (dashboard label) |
+| Geographic segments | Americas, Europe, Greater China, Japan, Rest of Asia Pacific |
+| Semantic model | 10 tables |
+| Final dashboard | 8 Deneb visuals |
 | Business insights | Fiscal-year-specific |
-| Reporting platform | Power BI |
+| Reporting platform | Power BI Desktop |
 
-FY2022 provides the historical baseline for year-over-year comparisons starting in FY2023.
-
----
+FY2022 provides the historical baseline for year-over-year comparisons beginning in FY2023. The dashboard's Accessories label represents the broader Wearables, Home and Accessories category.
 
 ## Data Sources
 
@@ -51,213 +119,187 @@ The financial datasets are based on Apple's official financial disclosures:
 - Quarterly Reports (Form 10-Q)
 - Official quarterly and annual financial results
 
-Primary source:
+Primary source: [Apple Investor Relations](https://investor.apple.com/).
 
-[Apple Investor Relations](https://investor.apple.com/)
-
----
+Revenue is organized into two analytical perspectives: product categories and geographic segments. Additional business context is presented separately from the core revenue calculations.
 
 ## Data Preparation
 
-Financial data was structured into analytical datasets suitable for product-level and geographic revenue analysis.
+The financial data was structured into analytical datasets suitable for Power BI modeling and reporting.
 
-The preparation process included:
-
-- Structuring financial revenue data into CSV datasets
-- Standardizing fiscal years and quarters
-- Organizing product categories and geographic segments
-- Maintaining consistent revenue units in USD millions
-- Deriving fourth-quarter revenue from annual and quarterly figures where required
-- Preparing historical periods for year-over-year comparisons
-- Creating fiscal period keys for relational data modeling
-
----
+- Standardized fiscal years, fiscal quarters, product categories and geographic segments.
+- Maintained consistent revenue units in USD millions.
+- Derived fourth-quarter values from annual revenue less Q1–Q3 where necessary.
+- Included historical periods required for prior-year calculations.
+- Created fiscal period keys to align both revenue fact tables.
+- Presented financial amounts in USD billions for executive reporting.
 
 ## Data Model & Architecture
 
-The Power BI semantic model consists of 10 tables.
-
-Its relational core follows a fact constellation architecture, with two revenue fact tables sharing a common fiscal period dimension.
-
-### Core Model
-
-| Table | Role |
-|---|---|
-| Fiscal_Period | Shared fiscal period dimension |
-| Product_Revenue | Product-level revenue fact table |
-| Regional_Revenue | Geographic revenue fact table |
+The Power BI semantic model consists of 10 tables. Its relational core follows a fact constellation architecture: two fact tables share a common fiscal period dimension.
 
 ```mermaid
 flowchart TD
-    FP["Fiscal_Period"]
-    PR["Product_Revenue"]
-    RR["Regional_Revenue"]
+    FP["Fiscal_Period<br/>Shared dimension"]
+    PR["Product_Revenue<br/>Product fact table"]
+    RR["Regional_Revenue<br/>Regional fact table"]
     FP -->|"1 to many"| PR
     FP -->|"1 to many"| RR
 ```
 
-The model uses one-to-many relationships and single-direction filtering from the shared fiscal period dimension to both revenue fact tables.
+### Core Model
+
+| Table | Role | Granularity |
+|---|---|---|
+| `Fiscal_Period` | Shared fiscal period dimension | Fiscal year and quarter |
+| `Product_Revenue` | Product revenue fact table | Fiscal quarter and product category |
+| `Regional_Revenue` | Regional revenue fact table | Fiscal quarter and region |
+
+The model uses one-to-many relationships and single-direction filtering from `Fiscal_Period` to both fact tables. Product and regional revenue are alternative breakdowns of the same business revenue and are analyzed independently rather than summed together.
 
 ### Supporting Tables
 
 | Table | Purpose |
 |---|---|
-| Quarter_Axis | Quarterly chart axis |
-| Quarter_Slicer | Quarter selection |
-| Revenue_Trend_Axis | Dynamic revenue trend axis |
-| Waterfall_Axis | Growth decomposition axis |
-| Regional_Trend_Data | Regional analysis support |
-| Sparkline_Years | Historical KPI trends |
-| Business_Insights | Fiscal-year-specific business insights |
+| `Quarter_Axis` | Quarterly chart axis |
+| `Quarter_Slicer` | Quarter selection |
+| `Revenue_Trend_Axis` | Dynamic revenue trend axis |
+| `Waterfall_Axis` | Growth decomposition axis |
+| `Regional_Trend_Data` | Supporting regional trend data |
+| `Sparkline_Years` | Historical KPI trends |
+| `Business_Insights` | Fiscal-year-specific business narratives |
 
-Disconnected supporting tables provide additional flexibility for period selection, visualization logic, historical comparisons, and analytical storytelling.
+These seven tables are disconnected in the final model view, supporting flexible visualization logic, period selection, historical comparisons, and business storytelling without additional physical relationships to the core fact tables.
 
----
+<!-- Add the final Model View screenshot here after uploading assets/data-model.png. -->
 
-## Interactive Filtering & Dynamic Calculations
+## Interactive Filtering & DAX
 
-The dashboard supports interactive financial period selection and context-dependent analytical calculations.
+The dashboard combines fiscal-year filtering with a dedicated quarter selector and context-dependent calculations.
 
 ### Fiscal Year Selection
 
-Users can switch between FY2023, FY2024, FY2025, and FY2026 to explore historical financial performance.
+Switching between FY2023, FY2024, FY2025 and FY2026 updates the annual financial analysis, including executive KPIs, product growth drivers, regional performance, revenue mix and fiscal-year-specific business insights.
 
-### Quarter Selection
+### Revenue Trend: Two Analytical Modes
 
-The revenue trend visualization supports two analytical perspectives:
+| Mode | Behavior |
+|---|---|
+| Year | Displays Q1–Q4 for the selected fiscal year with quarterly YoY indicators |
+| Quarter | Compares the selected quarter across FY2023–FY2026, including an average-value reference line |
 
-- Quarterly revenue performance within the selected fiscal year
-- Historical comparisons of a selected quarter across fiscal years
+The quarter selector enables like-for-like seasonal comparisons and changes the analytical perspective of the Revenue Trend visual. Business Insights retain their fiscal-year context.
+
+<!-- Add the selected-quarter screenshot after uploading assets/revenue-trend-quarter.png. -->
 
 ### Dynamic DAX Calculations
 
-- Total revenue
-- Prior-year revenue
-- Absolute revenue growth
-- Year-over-year percentage growth
-- Revenue beyond iPhone
-- Product revenue share
-- Product contribution to revenue growth
-- Regional revenue growth
-- Historical KPI trends
+| Measure group | Analytical purpose |
+|---|---|
+| Total and prior-year revenue | Financial performance and comparison baseline |
+| Absolute and percentage revenue growth | YoY performance |
+| Revenue beyond iPhone | Diversification analysis |
+| Product revenue share | Revenue composition |
+| Product contribution to net growth | Growth decomposition |
+| Regional revenue growth | Market performance |
+| Historical KPI trends | Financial momentum |
 
-Dynamic calculations and visualization logic respond to the relevant reporting context.
-
----
+The calculation logic combines fiscal-period context, dynamic comparisons and supporting tables to produce context-aware results rather than static annual summaries.
 
 ## Dashboard Features
 
 ### Executive KPIs
 
-- Total Revenue
-- Revenue Beyond iPhone
-- Year-over-year growth
-- Historical revenue sparklines
+Total Revenue and Revenue Beyond iPhone, accompanied by YoY indicators and historical revenue sparklines.
 
 ### Revenue Trend
 
-Interactive quarterly revenue analysis with year-over-year performance indicators and historical comparisons for selected quarters.
+Interactive quarterly revenue analysis, quarterly YoY growth indicators and historical comparisons for selected quarters.
 
 ### Revenue Growth Drivers
 
-Product-level contribution analysis identifying the categories responsible for revenue expansion or decline.
+Product-level decomposition of net annual revenue growth, distinguishing positive and negative contributions to financial performance.
 
 ### Regional Performance
 
-Geographic analysis combining a custom world map with regional revenue growth comparisons in both absolute and percentage terms.
+A custom geographic visualization combined with regional revenue growth comparisons in both absolute and percentage terms.
 
 ### Revenue Mix
 
-Product revenue composition, category-level performance, and dynamic identification of the largest revenue contributor.
+Product revenue composition, category-level YoY performance and identification of the largest revenue contributor.
 
-### Business Insights
+### Business Insights & Storytelling
 
-A dedicated insights section presented within a custom iPhone-inspired interface.
+A dedicated iPhone-inspired interface presents three contextual business insights for each selected fiscal year, creating a consistent narrative framework across FY2023–FY2026.
 
-The section connects quantitative financial results with broader business context, highlighting:
+The insights combine quantitative results with broader business context, including market dynamics, revenue diversification, growth concentration, profitability, supply chain pressures, and business opportunities and risks.
 
-- Market recovery
-- Revenue diversification
-- Growth concentration
-- Profitability
-- Supply chain pressures
-- Business opportunities and risks
+Unlike purely numerical KPIs, these cards provide an executive-level interpretation of financial performance. The `Business_Insights` table includes source, source URL and period fields. The `Show Business Insight` measure is used as a visual-level filter to display the relevant narratives. Contextual market observations are distinguished from calculations derived directly from revenue data.
 
-The displayed insights change according to the selected fiscal year, providing a contextual narrative alongside the financial visualizations.
-
----
-
-## Key Business Insights — FY2026
-
-| Metric | Result |
-|---|---:|
-| Total Revenue | $478.83B |
-| Annual Revenue Growth | +15.1% |
-| Revenue Beyond iPhone | $224.74B |
-| Revenue Beyond iPhone Growth | +8.8% |
-| iPhone Revenue Share | 53.1% |
-| iPhone Contribution to Revenue Growth | 71% |
-| Greater China Revenue Growth | +28.0% |
-
-### Growth Concentration
-
-iPhone generated approximately 71% of Apple's net annual revenue growth, highlighting its continued importance to the company's financial performance.
-
-### Revenue Diversification
-
-Revenue beyond iPhone reached $224.74 billion, demonstrating the substantial contribution of Apple's broader product and services ecosystem.
-
-### Regional Growth
-
-The Americas generated the largest absolute regional revenue increase, while Greater China recorded the highest percentage growth.
-
----
+<!-- Add alternative fiscal-year insights screenshots here when available. -->
 
 ## Analytical Quality Assurance
 
-The Power BI report includes a dedicated Analytics QA page for supporting analytical validation.
+The report includes a dedicated `Analytics QA` page that exposes core measures and supporting visuals separately from the final presentation layer.
 
-Key validation areas include:
+Validation areas represented on the QA page include:
 
-- Revenue aggregation
-- Fiscal period consistency
-- Year-over-year comparisons
-- Product revenue distribution
-- Regional revenue distribution
-- Dynamic reporting behavior
+- Total revenue and year-over-year growth.
+- Product revenue, regional revenue and revenue composition.
+- iPhone and Services revenue and revenue share.
+- Services YoY growth and change in revenue share (percentage points).
+- Product-level revenue change and regional YoY performance.
+- Growth-driver, regional-momentum and revenue-mix insight outputs.
 
----
+The QA page contains 18 visual elements, including the fiscal-year slicer, KPI cards and analytical charts. It supports numerical validation and troubleshooting separately from the final dashboard. The report also contains dedicated year and quarter selectors and tooltip specifications in the final Deneb visuals.
+
+<!-- Add the Analytics QA screenshot after uploading assets/analytics-qa.png. -->
+
+## Dashboard Design
+
+The dashboard uses a consistent Apple-inspired design system that balances analytical clarity with distinctive executive-level presentation.
+
+- Custom executive dashboard layout.
+- Frosted-glass analytical panels and restrained semantic color coding.
+- Consistent typography and clear visual hierarchy.
+- Custom Deneb chart geometry, data labels and map visualizations.
+- Central iPhone-inspired business insights interface.
+- Dynamic metrics, charts, labels and contextual narratives.
+
+The visual identity supports the analytical experience rather than replacing it.
 
 ## Tools & Technologies
 
 | Technology | Application |
 |---|---|
-| Power BI | Interactive business intelligence reporting |
-| DAX | Financial metrics and context-dependent calculations |
+| Power BI Desktop | Interactive BI reporting and semantic modeling |
+| DAX | Financial measures, YoY comparisons and filter-context logic |
 | Deneb | Custom analytical visualizations |
-| Vega / Vega-Lite | Declarative visualization logic and formatting |
+| Vega | Custom geographic visualization and Business Insights interface |
+| Vega-Lite | Declarative analytical charts and formatting |
 | CSV | Structured financial datasets |
-| GitHub | Project documentation and portfolio presentation |
+| GitHub | Documentation and portfolio presentation |
 
----
+## Repository Structure
 
-## Dashboard Design
+<!-- Planned structure: update this section to match the actual files as they are uploaded. -->
 
-The dashboard was developed using a consistent Apple-inspired design system focused on analytical clarity and executive-level presentation.
+```text
+Apple-Revenue-Intelligence/
+├── README.md
+├── assets/
+│   ├── dashboard-fy2026.png
+│   ├── data-model.png
+│   ├── analytics-qa.png
+│   └── revenue-trend-quarter.png
+├── power-bi/
+│   └── Apple_Revenue_Intelligence.pbix
+├── data/
+├── deneb/
+└── docs/
+```
 
-Key design principles:
-
-- Custom executive dashboard layout
-- Apple-inspired visual identity
-- Consistent typography and semantic color coding
-- Frosted glass analytical panels
-- iPhone-inspired business insights interface
-- Custom chart geometry and data labels
-- Clear visual hierarchy
-
-The design prioritizes analytical functionality while maintaining a distinctive visual identity.
-
----
+*Planned repository organization; file availability depends on the published contents.*
 
 ## Skills Demonstrated
 
@@ -269,24 +311,19 @@ The design prioritizes analytical functionality while maintaining a distinctive 
 - Revenue growth decomposition
 - Year-over-year analysis
 - Product and regional performance analysis
-- DAX calculations
+- DAX
 - Filter context management
-- Dynamic visualization logic
 - Custom data visualization
 - Interactive dashboard development
 - Analytical quality assurance
 - Business storytelling
 - UI/UX design for analytical products
 
----
-
 ## Author
 
 **Ihor Prudkyi — Data Analyst**
 
 [GitHub Profile](https://github.com/prutkih86-oss)
-
----
 
 ## Disclaimer
 
