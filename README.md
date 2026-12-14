@@ -151,8 +151,8 @@ The Power BI semantic model consists of 10 tables. Its relational core follows a
 ```mermaid
 flowchart TD
     FP["Fiscal_Period"]
-    PR["Product_Revenue"]
-    RR["Regional_Revenue"]
+    PR["Product_Revenue "]
+    RR["Regional_Revenue "]
 
     FP -->|"1 to many"| PR
     FP -->|"1 to many"| RR
