@@ -1,0 +1,101 @@
+﻿FiscalYear,FiscalQuarter,Category,Revenue_USD_Millions,SourceType
+2022,1,iPhone,71628,Apple FY22 Q1 financial statements
+2022,1,Mac,10852,Apple FY22 Q1 financial statements
+2022,1,iPad,7248,Apple FY22 Q1 financial statements
+2022,1,"Wearables, Home and Accessories",14701,Apple FY22 Q1 financial statements
+2022,1,Services,19516,Apple FY22 Q1 financial statements
+2022,2,iPhone,50570,Apple FY22 Q2 financial statements
+2022,2,Mac,10435,Apple FY22 Q2 financial statements
+2022,2,iPad,7646,Apple FY22 Q2 financial statements
+2022,2,"Wearables, Home and Accessories",8806,Apple FY22 Q2 financial statements
+2022,2,Services,19821,Apple FY22 Q2 financial statements
+2022,3,iPhone,40665,Apple FY22 Q3 financial statements
+2022,3,Mac,7382,Apple FY22 Q3 financial statements
+2022,3,iPad,7224,Apple FY22 Q3 financial statements
+2022,3,"Wearables, Home and Accessories",8084,Apple FY22 Q3 financial statements
+2022,3,Services,19604,Apple FY22 Q3 financial statements
+2022,4,iPhone,42626,Apple FY22 Q4 financial statements
+2022,4,Mac,11508,Apple FY22 Q4 financial statements
+2022,4,iPad,7174,Apple FY22 Q4 financial statements
+2022,4,"Wearables, Home and Accessories",9650,Apple FY22 Q4 financial statements
+2022,4,Services,19188,Apple FY22 Q4 financial statements
+2023,1,iPhone,65775,10-Q (quarterly)
+2023,1,Mac,7735,10-Q (quarterly)
+2023,1,iPad,9396,10-Q (quarterly)
+2023,1,"Wearables, Home and Accessories",13482,10-Q (quarterly)
+2023,1,Services,20766,10-Q (quarterly)
+2023,2,iPhone,51334,10-Q (quarterly)
+2023,2,Mac,7168,10-Q (quarterly)
+2023,2,iPad,6670,10-Q (quarterly)
+2023,2,"Wearables, Home and Accessories",8757,10-Q (quarterly)
+2023,2,Services,20907,10-Q (quarterly)
+2023,3,iPhone,39669,10-Q (quarterly)
+2023,3,Mac,6840,10-Q (quarterly)
+2023,3,iPad,5791,10-Q (quarterly)
+2023,3,"Wearables, Home and Accessories",8284,10-Q (quarterly)
+2023,3,Services,21213,10-Q (quarterly)
+2023,4,iPhone,43805,10-K FY2023 (annual minus Q1-Q3)
+2023,4,Mac,7614,10-K FY2023 (annual minus Q1-Q3)
+2023,4,iPad,6443,10-K FY2023 (annual minus Q1-Q3)
+2023,4,"Wearables, Home and Accessories",9322,10-K FY2023 (annual minus Q1-Q3)
+2023,4,Services,22314,10-K FY2023 (annual minus Q1-Q3)
+2024,1,iPhone,69702,10-Q (quarterly)
+2024,1,Mac,7780,10-Q (quarterly)
+2024,1,iPad,7023,10-Q (quarterly)
+2024,1,"Wearables, Home and Accessories",11953,10-Q (quarterly)
+2024,1,Services,23117,10-Q (quarterly)
+2024,2,iPhone,45963,10-Q (quarterly)
+2024,2,Mac,7451,10-Q (quarterly)
+2024,2,iPad,5559,10-Q (quarterly)
+2024,2,"Wearables, Home and Accessories",7913,10-Q (quarterly)
+2024,2,Services,23867,10-Q (quarterly)
+2024,3,iPhone,39296,10-Q (quarterly)
+2024,3,Mac,7009,10-Q (quarterly)
+2024,3,iPad,7162,10-Q (quarterly)
+2024,3,"Wearables, Home and Accessories",8097,10-Q (quarterly)
+2024,3,Services,24213,10-Q (quarterly)
+2024,4,iPhone,46222,10-K FY2026 (annual minus Q1-Q3)
+2024,4,Mac,7744,10-K FY2026 (annual minus Q1-Q3)
+2024,4,iPad,6950,10-K FY2026 (annual minus Q1-Q3)
+2024,4,"Wearables, Home and Accessories",9042,10-K FY2026 (annual minus Q1-Q3)
+2024,4,Services,24972,10-K FY2026 (annual minus Q1-Q3)
+2025,1,iPhone,69138,10-Q (quarterly)
+2025,1,Mac,8987,10-Q (quarterly)
+2025,1,iPad,8088,10-Q (quarterly)
+2025,1,"Wearables, Home and Accessories",11747,10-Q (quarterly)
+2025,1,Services,26340,10-Q (quarterly)
+2025,2,iPhone,46841,10-Q (quarterly)
+2025,2,Mac,7949,10-Q (quarterly)
+2025,2,iPad,6402,10-Q (quarterly)
+2025,2,"Wearables, Home and Accessories",7522,10-Q (quarterly)
+2025,2,Services,26645,10-Q (quarterly)
+2025,3,iPhone,44582,10-Q FY2026 Q3 (prior-year comparative)
+2025,3,Mac,8046,10-Q FY2026 Q3 (prior-year comparative)
+2025,3,iPad,6581,10-Q FY2026 Q3 (prior-year comparative)
+2025,3,"Wearables, Home and Accessories",7404,10-Q FY2026 Q3 (prior-year comparative)
+2025,3,Services,27423,10-Q FY2026 Q3 (prior-year comparative)
+2025,4,iPhone,49025,10-K FY2026 (annual minus Q1-Q3)
+2025,4,Mac,8726,10-K FY2026 (annual minus Q1-Q3)
+2025,4,iPad,6952,10-K FY2026 (annual minus Q1-Q3)
+2025,4,"Wearables, Home and Accessories",9013,10-K FY2026 (annual minus Q1-Q3)
+2025,4,Services,28750,10-K FY2026 (annual minus Q1-Q3)
+2026,1,iPhone,85269,10-Q (quarterly)
+2026,1,Mac,8386,10-Q (quarterly)
+2026,1,iPad,8595,10-Q (quarterly)
+2026,1,"Wearables, Home and Accessories",11493,10-Q (quarterly)
+2026,1,Services,30013,10-Q (quarterly)
+2026,2,iPhone,56994,10-Q (quarterly)
+2026,2,Mac,8399,10-Q (quarterly)
+2026,2,iPad,6914,10-Q (quarterly)
+2026,2,"Wearables, Home and Accessories",7901,10-Q (quarterly)
+2026,2,Services,30976,10-Q (quarterly)
+2026,3,iPhone,54252,10-Q (quarterly)
+2026,3,Mac,10352,10-Q (quarterly)
+2026,3,iPad,6191,10-Q (quarterly)
+2026,3,"Wearables, Home and Accessories",7883,10-Q (quarterly)
+2026,3,Services,30739,10-Q (quarterly)
+2026,4,iPhone,57583,10-K FY2026 (annual minus Q1-Q3)
+2026,4,Mac,10792,10-K FY2026 (annual minus Q1-Q3)
+2026,4,iPad,6229,10-K FY2026 (annual minus Q1-Q3)
+2026,4,"Wearables, Home and Accessories",8300,10-K FY2026 (annual minus Q1-Q3)
+2026,4,Services,31573,10-K FY2026 (annual minus Q1-Q3)

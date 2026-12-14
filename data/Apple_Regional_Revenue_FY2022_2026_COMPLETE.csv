@@ -1,0 +1,101 @@
+﻿FiscalYear,FiscalQuarter,Region,Revenue_USD_Millions,SourceType
+2022,1,Americas,51496,Apple FY22 Q1 financial statements
+2022,1,Europe,29749,Apple FY22 Q1 financial statements
+2022,1,Greater China,25783,Apple FY22 Q1 financial statements
+2022,1,Japan,7107,Apple FY22 Q1 financial statements
+2022,1,Rest of Asia Pacific,9810,Apple FY22 Q1 financial statements
+2022,2,Americas,40882,Apple FY22 Q2 financial statements
+2022,2,Europe,23287,Apple FY22 Q2 financial statements
+2022,2,Greater China,18343,Apple FY22 Q2 financial statements
+2022,2,Japan,7724,Apple FY22 Q2 financial statements
+2022,2,Rest of Asia Pacific,7042,Apple FY22 Q2 financial statements
+2022,3,Americas,37472,Apple FY22 Q3 financial statements
+2022,3,Europe,19287,Apple FY22 Q3 financial statements
+2022,3,Greater China,14604,Apple FY22 Q3 financial statements
+2022,3,Japan,5446,Apple FY22 Q3 financial statements
+2022,3,Rest of Asia Pacific,6150,Apple FY22 Q3 financial statements
+2022,4,Americas,39808,Apple FY22 Q4 financial statements
+2022,4,Europe,22795,Apple FY22 Q4 financial statements
+2022,4,Greater China,15470,Apple FY22 Q4 financial statements
+2022,4,Japan,5700,Apple FY22 Q4 financial statements
+2022,4,Rest of Asia Pacific,6373,Apple FY22 Q4 financial statements
+2023,1,Americas,49278,10-Q (quarterly)
+2023,1,Europe,27681,10-Q (quarterly)
+2023,1,Greater China,23905,10-Q (quarterly)
+2023,1,Japan,6755,10-Q (quarterly)
+2023,1,Rest of Asia Pacific,9535,10-Q (quarterly)
+2023,2,Americas,37784,10-Q (quarterly)
+2023,2,Europe,23945,10-Q (quarterly)
+2023,2,Greater China,17812,10-Q (quarterly)
+2023,2,Japan,7176,10-Q (quarterly)
+2023,2,Rest of Asia Pacific,8119,10-Q (quarterly)
+2023,3,Americas,35383,10-Q (quarterly)
+2023,3,Europe,20205,10-Q (quarterly)
+2023,3,Greater China,15758,10-Q (quarterly)
+2023,3,Japan,4821,10-Q (quarterly)
+2023,3,Rest of Asia Pacific,5630,10-Q (quarterly)
+2023,4,Americas,40115,10-K FY2023 (annual minus Q1-Q3)
+2023,4,Europe,22463,10-K FY2023 (annual minus Q1-Q3)
+2023,4,Greater China,15084,10-K FY2023 (annual minus Q1-Q3)
+2023,4,Japan,5505,10-K FY2023 (annual minus Q1-Q3)
+2023,4,Rest of Asia Pacific,6331,10-K FY2023 (annual minus Q1-Q3)
+2024,1,Americas,50430,10-Q (quarterly)
+2024,1,Europe,30397,10-Q (quarterly)
+2024,1,Greater China,20819,10-Q (quarterly)
+2024,1,Japan,7767,10-Q (quarterly)
+2024,1,Rest of Asia Pacific,10162,10-Q (quarterly)
+2024,2,Americas,37273,10-Q (quarterly)
+2024,2,Europe,24123,10-Q (quarterly)
+2024,2,Greater China,16372,10-Q (quarterly)
+2024,2,Japan,6262,10-Q (quarterly)
+2024,2,Rest of Asia Pacific,6723,10-Q (quarterly)
+2024,3,Americas,37678,10-Q (quarterly)
+2024,3,Europe,21884,10-Q (quarterly)
+2024,3,Greater China,14728,10-Q (quarterly)
+2024,3,Japan,5097,10-Q (quarterly)
+2024,3,Rest of Asia Pacific,6390,10-Q (quarterly)
+2024,4,Americas,41664,10-K FY2026 (annual minus Q1-Q3)
+2024,4,Europe,24924,10-K FY2026 (annual minus Q1-Q3)
+2024,4,Greater China,15033,10-K FY2026 (annual minus Q1-Q3)
+2024,4,Japan,5926,10-K FY2026 (annual minus Q1-Q3)
+2024,4,Rest of Asia Pacific,7383,10-K FY2026 (annual minus Q1-Q3)
+2025,1,Americas,52648,10-Q (quarterly)
+2025,1,Europe,33861,10-Q (quarterly)
+2025,1,Greater China,18513,10-Q (quarterly)
+2025,1,Japan,8987,10-Q (quarterly)
+2025,1,Rest of Asia Pacific,10291,10-Q (quarterly)
+2025,2,Americas,40315,10-Q (quarterly)
+2025,2,Europe,24454,10-Q (quarterly)
+2025,2,Greater China,16002,10-Q (quarterly)
+2025,2,Japan,7298,10-Q (quarterly)
+2025,2,Rest of Asia Pacific,7290,10-Q (quarterly)
+2025,3,Americas,41198,10-Q FY2026 Q3 (prior-year comparative)
+2025,3,Europe,24014,10-Q FY2026 Q3 (prior-year comparative)
+2025,3,Greater China,15369,10-Q FY2026 Q3 (prior-year comparative)
+2025,3,Japan,5782,10-Q FY2026 Q3 (prior-year comparative)
+2025,3,Rest of Asia Pacific,7673,10-Q FY2026 Q3 (prior-year comparative)
+2025,4,Americas,44192,10-K FY2026 (annual minus Q1-Q3)
+2025,4,Europe,28703,10-K FY2026 (annual minus Q1-Q3)
+2025,4,Greater China,14493,10-K FY2026 (annual minus Q1-Q3)
+2025,4,Japan,6636,10-K FY2026 (annual minus Q1-Q3)
+2025,4,Rest of Asia Pacific,8442,10-K FY2026 (annual minus Q1-Q3)
+2026,1,Americas,58529,10-Q (quarterly)
+2026,1,Europe,38146,10-Q (quarterly)
+2026,1,Greater China,25526,10-Q (quarterly)
+2026,1,Japan,9413,10-Q (quarterly)
+2026,1,Rest of Asia Pacific,12142,10-Q (quarterly)
+2026,2,Americas,45093,10-Q (quarterly)
+2026,2,Europe,28055,10-Q (quarterly)
+2026,2,Greater China,20497,10-Q (quarterly)
+2026,2,Japan,8401,10-Q (quarterly)
+2026,2,Rest of Asia Pacific,9138,10-Q (quarterly)
+2026,3,Americas,45781,10-Q (quarterly)
+2026,3,Europe,29395,10-Q (quarterly)
+2026,3,Greater China,18816,10-Q (quarterly)
+2026,3,Japan,6554,10-Q (quarterly)
+2026,3,Rest of Asia Pacific,8871,10-Q (quarterly)
+2026,4,Americas,48680,10-K FY2026 (annual minus Q1-Q3)
+2026,4,Europe,32008,10-K FY2026 (annual minus Q1-Q3)
+2026,4,Greater China,17539,10-K FY2026 (annual minus Q1-Q3)
+2026,4,Japan,6540,10-K FY2026 (annual minus Q1-Q3)
+2026,4,Rest of Asia Pacific,9710,10-K FY2026 (annual minus Q1-Q3)
