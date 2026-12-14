@@ -200,7 +200,9 @@ Switching between FY2023, FY2024, FY2025 and FY2026 updates the annual financial
 
 The quarter selector enables like-for-like seasonal comparisons and changes the analytical perspective of the Revenue Trend visual. Business Insights retain their fiscal-year context.
 
-<!-- Add the selected-quarter screenshot after uploading assets/revenue-trend-quarter.png. -->
+![Revenue Trend — Q4 comparison across FY2023–FY2026](assets/revenue-trend-quarter.jpg)
+
+*Quarter selection mode: historical Q4 revenue comparison across four fiscal years, including an average revenue reference line.*
 
 ### Dynamic DAX Calculations
 
