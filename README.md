@@ -181,7 +181,9 @@ The model uses one-to-many relationships and single-direction filtering from `Fi
 
 These seven tables are disconnected in the final model view, supporting flexible visualization logic, period selection, historical comparisons, and business storytelling without additional physical relationships to the core fact tables.
 
-<!-- Add the final Model View screenshot here after uploading assets/data-model.png. -->
+![Power BI Data Model](assets/data-model.jpg)
+
+*Power BI semantic model: two fact tables, one shared fiscal period dimension, and seven disconnected supporting tables.*
 
 ## Interactive Filtering & DAX
 
