@@ -157,8 +157,6 @@ flowchart TD
     FP -->|"1 to many"| PR
     FP -->|"1 to many"| RR
 ```
- -->|"1 to many"| RR
-```
 
 ### Core Model
 
