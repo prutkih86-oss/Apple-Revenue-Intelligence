@@ -15,7 +15,7 @@ The project combines financial analytics, relational data modeling, dynamic DAX 
 
 ## Dashboard Preview
 
-![Apple Business Intelligence — FY2026 dashboard](assets/dashboard-fy2026.png)
+![Apple Business Intelligence — FY2026 dashboard](assets/dashboard-fy2026.jpg)
 
 *Interactive executive dashboard featuring revenue KPIs, quarterly trends, product growth drivers, regional performance, revenue mix, and a dedicated iPhone-inspired Business Insights interface.*
 
