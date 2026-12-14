@@ -19,6 +19,16 @@ The project combines financial analytics, relational data modeling, dynamic DAX 
 
 *Interactive executive dashboard featuring revenue KPIs, quarterly trends, product growth drivers, regional performance, revenue mix, and a dedicated iPhone-inspired Business Insights interface.*
 
+### Historical Dashboard Views
+
+Explore Apple's financial performance across different fiscal years. Each view demonstrates dynamic KPIs, revenue trends, regional performance, product composition, and year-specific business insights.
+
+| FY2023 | FY2024 | FY2025 |
+|:---:|:---:|:---:|
+| [![FY2023](assets/dashboard-fy2023.jpg)](assets/dashboard-fy2023.jpg) | [![FY2024](assets/dashboard-fy2024.jpg)](assets/dashboard-fy2024.jpg) | [![FY2025](assets/dashboard-fy2025.jpg)](assets/dashboard-fy2025.jpg) |
+
+*Click any dashboard preview to explore the full-size image.*
+
 ## Key Business Insights — FY2023–FY2026
 
 The dashboard explores four fiscal years and 16 quarters of financial performance, identifying changes in revenue dynamics, growth drivers, regional performance, and strategic business challenges.
