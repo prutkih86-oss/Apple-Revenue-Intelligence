@@ -296,24 +296,31 @@ The visual identity supports the analytical experience rather than replacing it.
 
 ## Repository Structure
 
-<!-- Planned structure: update this section to match the actual files as they are uploaded. -->
-
-```text
+```
 Apple-Revenue-Intelligence/
 ├── README.md
 ├── assets/
-│   ├── dashboard-fy2026.png
-│   ├── data-model.png
-│   ├── analytics-qa.png
-│   └── revenue-trend-quarter.png
-├── power-bi/
-│   └── Apple_Revenue_Intelligence.pbix
-├── data/
-├── deneb/
-└── docs/
+│   ├── dashboard-fy2023.jpg
+│   ├── dashboard-fy2024.jpg
+│   ├── dashboard-fy2025.jpg
+│   ├── dashboard-fy2026.jpg
+│   ├── revenue-trend-quarter.jpg
+│   └── data-model.jpg
+└── data/
+    ├── Apple_Product_Revenue_FY2022_2026_COMPLETE.csv
+    └── Apple_Regional_Revenue_FY2022_2026_COMPLETE.csv
 ```
 
-*Planned repository organization; file availability depends on the published contents.*
+### Financial Datasets
+
+- [Product Revenue — FY2022–FY2026](data/Apple_Product_Revenue_FY2022_2026_COMPLETE.csv)
+- [Regional Revenue — FY2022–FY2026](data/Apple_Regional_Revenue_FY2022_2026_COMPLETE.csv)
+
+### Power BI Project Availability
+
+The original PBIX file is intentionally kept private to protect the proprietary dashboard design and analytical implementation.
+
+A live demonstration and technical walkthrough are available upon request for recruitment and interview purposes.
 
 ## Skills Demonstrated
 
