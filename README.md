@@ -15,7 +15,7 @@ The project combines financial analytics, relational data modeling, dynamic DAX 
 
 ## Dashboard Preview
 
-![Apple Business Intelligence — FY2026 dashboard](assets/dashboard-fy2026.jpg)
+![Apple Business Intelligence — FY2026 dashboard](assets/dashboard-fy2026.png)
 
 *Interactive executive dashboard featuring revenue KPIs, quarterly trends, product growth drivers, regional performance, revenue mix, and a dedicated iPhone-inspired Business Insights interface.*
 
@@ -25,7 +25,7 @@ Explore Apple's financial performance across different fiscal years. Each view d
 
 | FY2023 | FY2024 | FY2025 |
 |:---:|:---:|:---:|
-| [![FY2023](assets/dashboard-fy2023.jpg)](assets/dashboard-fy2023.jpg) | [![FY2024](assets/dashboard-fy2024.jpg)](assets/dashboard-fy2024.jpg) | [![FY2025](assets/dashboard-fy2025.jpg)](assets/dashboard-fy2025.jpg) |
+| [![FY2023](assets/dashboard-fy2023.png)](assets/dashboard-fy2023.png) | [![FY2024](assets/dashboard-fy2024.png)](assets/dashboard-fy2024.png) | [![FY2025](assets/dashboard-fy2025.png)](assets/dashboard-fy2025.png) |
 
 *Click any dashboard preview to explore the full-size image.*
 
@@ -204,9 +204,9 @@ Switching between FY2023, FY2024, FY2025 and FY2026 updates the annual financial
 
 The quarter selector enables like-for-like seasonal comparisons and changes the analytical perspective of the Revenue Trend visual. Business Insights retain their fiscal-year context.
 
-![Revenue Trend — Q4 comparison across FY2023–FY2026](assets/revenue-trend-quarter.jpg)
+![Revenue Trend — Q1 comparison across FY2023–FY2026](assets/revenue-trend-quarter.png)
 
-*Quarter selection mode: historical Q4 revenue comparison across four fiscal years, including an average revenue reference line.*
+*Quarter selection mode: historical Q1 revenue comparison across four fiscal years, including an average revenue reference line.*
 
 ### Dynamic DAX Calculations
 
